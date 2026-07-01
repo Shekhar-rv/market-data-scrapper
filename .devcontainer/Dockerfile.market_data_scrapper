@@ -1,6 +1,6 @@
 FROM python:3.12-slim
 
-RUN apt-get update
+RUN apt-get update && apt-get install -y openssh-client
 
 RUN mkdir -p /python_dev
 WORKDIR /market-data-scrapper
