@@ -1,0 +1,11 @@
+services:
+  python:
+    container_name: market-data-scrapper
+    build:
+      dockerfile: ./.devcontainer/Dockerfile.market_data_scrapper
+      context: ../
+    volumes:
+      - ../:/market-data-scrapper/
+    tty: true
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
